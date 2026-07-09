@@ -1,3 +1,23 @@
-<div>
-    <!-- People find pleasure in different ways. I find it in keeping my mind clear. - Marcus Aurelius -->
-</div>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Sarab">
+    <meta name="description" content="Sarab - Fast Food & Restaurant HTML Template">
+    <title>Sarab - Fast Food & Restaurant HTML Template</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet" />
+    <!-- Bootstrap 5.3 -->
+    <link href="{{ asset('template_frontEnd/sarab/css/bootstrap.min.css') }}" rel="stylesheet" />
+    <!-- AOS Animate on Scroll -->
+    <link href="{{ asset('template_frontEnd/sarab/css/aos.css') }}" rel="stylesheet" />
+    <!-- Swiper -->
+    <link href="{{ asset('template_frontEnd/sarab/css/swiper-bundle.min.css') }}" rel="stylesheet" />
+    <!-- all min css -->
+    <link rel="stylesheet" href="{{ asset('template_frontEnd/sarab/css/all.min.css') }}" />
+    <!-- magnific CSS -->
+    <link rel="stylesheet" href="{{ asset('template_frontEnd/sarab/css/magnific-popup.css') }}" />
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="{{ asset('template_frontEnd/sarab/css/style.css') }}" />
+</head>
